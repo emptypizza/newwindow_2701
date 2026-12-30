@@ -1,0 +1,1061 @@
+{
+  "project": "newwindow00",
+  "title": "새창 · 리싸이클 컴퍼니 · LEEDS × GGHF 통합 전략·DX 리서치",
+  "asOfDate": "2026-12-30",
+  "pivotDate": "2026-02-16",
+  "entities": [
+    {
+      "id": "saechang_corp",
+      "name": "(주)새창",
+      "role": "모기업 · 폐차·자원순환 본업 및 B2C/B2B 브랜드",
+      "location": "경기도 파주시",
+      "established": "2019",
+      "focus": "친환경 폐차 해체, 고철·비철·부품 공급망, 시설투자 및 2세 디지털 전환"
+    },
+    {
+      "id": "recycle_company",
+      "name": "리싸이클 컴퍼니 (LEEDS)",
+      "role": "1996년 2월생 최성진 청년대표 개인사업체 · DX 및 신사업 추진 허브",
+      "location": "경기도 파주시",
+      "established": "2020-05-12",
+      "goldenWindowEnd": "2027-05-11",
+      "brnMasked": "705-36-*****",
+      "focus": "자동차 부품·중고차 수출·연구개발·폐자동차 중개, 에코스타트업·창업도약 트랙"
+    },
+    {
+      "id": "gghf_dx",
+      "name": "GGHF (최경환 · LEEDS 매니징/개발)",
+      "role": "실무 전산 감사, ERP/CRM 설계, 현장 앱·플랫폼 아키텍처, 2세 경영 멘토링",
+      "location": "서울 마포구 · 경기도 안양 기반",
+      "established": "2012-10-03",
+      "brnMasked": "138-11-*****",
+      "focus": "원장·세무 대사 표준화, Field DX App 및 리사이클마켓 v1 개발 총괄"
+    }
+  ],
+  "financials": {
+    "companyName": "(주)새창",
+    "unit": "KRW",
+    "years": [
+      {
+        "year": 2020,
+        "term": "제2기",
+        "revenue": 2138328202,
+        "cogs": 1601930050,
+        "grossProfit": 536398152,
+        "sga": 466930898,
+        "operatingProfit": 69467254,
+        "netIncome": 87141077,
+        "assets": 318788272,
+        "liabilities": 178885261,
+        "equity": 139903011,
+        "inventory": 10700000,
+        "sourceIds": ["arch_fs_2020_2022"]
+      },
+      {
+        "year": 2021,
+        "term": "제3기",
+        "revenue": 5059375674,
+        "cogs": 3586882975,
+        "grossProfit": 1472492699,
+        "sga": 1145307029,
+        "operatingProfit": 327185670,
+        "netIncome": 351786944,
+        "assets": 3170466492,
+        "liabilities": 2678776537,
+        "equity": 491689955,
+        "inventory": 0,
+        "sourceIds": ["arch_fs_2020_2022"]
+      },
+      {
+        "year": 2022,
+        "term": "제4기",
+        "revenue": 9402925391,
+        "cogs": 7081637527,
+        "grossProfit": 2321287864,
+        "sga": 1705577604,
+        "operatingProfit": 615710260,
+        "netIncome": 457865011,
+        "assets": 3485452388,
+        "liabilities": 2535897422,
+        "equity": 949554966,
+        "inventory": 0,
+        "sourceIds": ["arch_fs_2023"]
+      },
+      {
+        "year": 2023,
+        "term": "제5기",
+        "revenue": 7764181117,
+        "cogs": 5589895604,
+        "grossProfit": 2174285513,
+        "sga": 1857214266,
+        "operatingProfit": 317071247,
+        "interestExpense": 158081742,
+        "netIncome": 99957317,
+        "assets": 3558235580,
+        "liabilities": 2508723297,
+        "equity": 1049512283,
+        "inventory": 1222793000,
+        "sourceIds": ["arch_fs_2023"]
+      }
+    ],
+    "sga2023Total": 1857214266,
+    "sga2023Breakdown": [
+      {
+        "id": "logistics",
+        "label": "운반비",
+        "amountKrw": 431877354,
+        "color": "#e6f0b9",
+        "lever": "배차·공차 회수 최적화 및 제강사 직납 비중 확대로 운임 누수 절감",
+        "sourceIds": ["arch_fs_2023"]
+      },
+      {
+        "id": "labor",
+        "label": "급여 · 복리후생",
+        "amountKrw": 404800876,
+        "color": "#94b8a4",
+        "lever": "수기 장부·중복 검수 자동화로 현장·관리직 1인당 처리 대수 향상",
+        "sourceIds": ["arch_fs_2023"]
+      },
+      {
+        "id": "fees",
+        "label": "지급수수료",
+        "amountKrw": 313864397,
+        "color": "#e89862",
+        "lever": "외부 중개 의존 축소 → 네이버 로컬 SEO · 카톡 3분 직유입 견적 전환",
+        "sourceIds": ["arch_fs_2023"]
+      },
+      {
+        "id": "outsourcing",
+        "label": "외주비",
+        "amountKrw": 287652600,
+        "color": "#649682",
+        "lever": "표준 해체·부품 등급화 및 자체 DX 시스템 내재화로 외주 의존 완화",
+        "sourceIds": ["arch_fs_2023"]
+      },
+      {
+        "id": "operations",
+        "label": "소모품 · 임차 · 기타",
+        "amountKrw": 419019039,
+        "color": "#a8b99c",
+        "lever": "소모품비 1.53억 · 임차료 1.30억 · 전력/감가/수선 등 13개 과목",
+        "sourceIds": ["arch_fs_2023"]
+      }
+    ]
+  },
+  "scrapOperations": {
+    "period": "2024년 2분기 (4–6월)",
+    "monthlyPurchases": [
+      {
+        "id": "apr",
+        "month": "2024.04",
+        "scrapTrades": 21,
+        "weightKg": 312750,
+        "scrapSupplyKrw": 65846300,
+        "unitPriceRange": "147.78–250원/kg",
+        "note": "초기 전산화 전후, 단가 변동폭이 가장 컸던 구간"
+      },
+      {
+        "id": "may",
+        "month": "2024.05",
+        "scrapTrades": 29,
+        "weightKg": 395330,
+        "scrapSupplyKrw": 79184000,
+        "unitPriceRange": "180–210원/kg",
+        "note": "최대 매입 물량(395.3톤), 운임 전표 분리 관리 착수"
+      },
+      {
+        "id": "jun",
+        "month": "2024.06",
+        "scrapTrades": 12,
+        "weightKg": 183970,
+        "scrapSupplyKrw": 35642900,
+        "freightTrades": 8,
+        "freightSupplyKrw": 2550000,
+        "totalReconciledSupplyKrw": 38192900,
+        "unitPriceRange": "170–210원/kg",
+        "note": "고철(35,642,900원) + 운임(2,550,000원) = 세금계산서 26건(38,192,900원) 1원 일치"
+      }
+    ],
+    "salesShipment": {
+      "partnerCode": "R리사이클 (제강 납품)",
+      "trades": 7,
+      "weightKg": 185480,
+      "unitPriceKrw": 225,
+      "supplyKrw": 41733000,
+      "sourceIds": ["arch_scrap_ledger"]
+    },
+    "juneReconciliation": {
+      "invoiceCount": 26,
+      "scrapSupplyKrw": 35642900,
+      "freightSupplyKrw": 2550000,
+      "totalSupplyKrw": 38192900,
+      "totalVatKrw": 3819290,
+      "totalGrossKrw": 42012190,
+      "partners": [
+        {
+          "id": "partner_h",
+          "code": "H폐차장 (김포)",
+          "invoices": 5,
+          "supplyKrw": 9312600,
+          "grossKrw": 10243860,
+          "type": "고철 (수정세금계산서 상계 포함)"
+        },
+        {
+          "id": "partner_k",
+          "code": "K자원 (파주)",
+          "invoices": 4,
+          "supplyKrw": 7841300,
+          "grossKrw": 8625430,
+          "type": "고철 (수정세금계산서 상계 포함)"
+        },
+        {
+          "id": "partner_c",
+          "code": "C철강·물류 (김포)",
+          "invoices": 10,
+          "supplyKrw": 6811700,
+          "grossKrw": 7492870,
+          "type": "고철 + 운반용역 8건 합산"
+        },
+        {
+          "id": "partner_e",
+          "code": "E산업 (보령)",
+          "invoices": 2,
+          "supplyKrw": 5955300,
+          "grossKrw": 6550830,
+          "type": "고철 매입"
+        },
+        {
+          "id": "partner_j",
+          "code": "J폐차산업",
+          "invoices": 1,
+          "supplyKrw": 3056000,
+          "grossKrw": 3361600,
+          "type": "고철 매입"
+        },
+        {
+          "id": "partner_d",
+          "code": "D폐차서비스 (인천)",
+          "invoices": 3,
+          "supplyKrw": 2856000,
+          "grossKrw": 3141600,
+          "type": "고철 (수정세금계산서 상계 포함)"
+        },
+        {
+          "id": "partner_s",
+          "code": "S폐차산업 (양주)",
+          "invoices": 1,
+          "supplyKrw": 2360000,
+          "grossKrw": 2596000,
+          "type": "고철 매입"
+        }
+      ],
+      "auditFindings": [
+        "기존 수기·엑셀 집계 시트에서 #REF! 수식 참조 오류 및 날짜/거래처 열 밀림 현상 발견",
+        "수정세금계산서(-3,276,000원, -5,340,900원, -3,024,000원) 미상계 시 매입액 과대계상 위험 차단",
+        "고철 중량 단가(170~210원/kg)와 별도 운임(건당 10만~60만 원)을 분리해야 1원 단위 대사 가능"
+      ],
+      "sourceIds": ["arch_scrap_ledger", "arch_tax_june"]
+    }
+  },
+  "tracks": [
+    {
+      "id": "field-dx",
+      "tabLabel": "01 현장 DX · 최경환 작업",
+      "kicker": "01 / FIELD DX & MARC CHOI WORKS",
+      "title": "수기 장부의 오류를 끝내고 현장 증빙·원장을 1원 단위로 잇다.",
+      "summary": "2026년 2월 16일 설날 3자 회의에서 금융투자·해외체류 구상을 중단하고 새창 본업으로 집중하기로 결정한 뒤, 최경환(GGHF)은 2024년부터 축적한 원장 감사, ERP·CRM 실사, 크로스플랫폼 앱 서명 인프라를 2026년 현장 폐품·폐자재 전산 표준화에 직접 투입합니다.",
+      "owner": "최경환 (GGHF · 실무 전산 설계/개발) + 최성진 (현장 실사·조율)",
+      "timeline": "2024.06 원장 감사 → 2026.02.16 피벗 확정 → 2026.04~ 전산·증빙 가동",
+      "kpis": [
+        "6월 전자세금계산서 26건(38,192,900원) 1원 대사 완료",
+        "ECount ERP(월 3~5만) × Salesforce CRM 이원화 설계",
+        "Android 서명키(upload_cert.der) · Mac-Win 크로스 환경 구축"
+      ],
+      "deliverables": [
+        "입고 현장 사진·계근표 타임스탬프 증빙 프로토콜",
+        "고철·비철·부품 품목코드 및 수정세금계산서 자동 상계 템플릿",
+        "4개월 소프트 멘토링(월 16h, 월 69만 원) 기반 주간 1회 오프라인 + 1회 체크인"
+      ],
+      "relatedTab": "rnd_dx_budget",
+      "relatedLabel": "R&D · DX 실비 내역 보기",
+      "sourceIds": ["arch_scrap_ledger", "arch_erp_crm", "arch_pivot_2026", "arch_contract_leeds"]
+    },
+    {
+      "id": "marketing",
+      "tabLabel": "02 새창 마케팅 계획",
+      "kicker": "02 / SAECHANG 3-AXIS MARKETING PLAN",
+      "title": "지급수수료·외주비 6.02억 레버를 줄이는 직유입 · 파트너 · ESG 마케팅.",
+      "summary": "2023년 (주)새창 판관비 18.57억 중 지급수수료(3.14억)와 외주비(2.88억)가 32.4%를 차지합니다. 외부 중개 플랫폼·브로커 의존도를 낮추고 차주·법인·파트너 폐차장이 (주)새창과 직접 연결되는 3축 마케팅 파이프라인을 구축합니다.",
+      "owner": "최성진 청년대표 (B2B/현장) + 최경환 GGHF (디지털 퍼널·콘텐츠 자동화)",
+      "timeline": "2026 Q2 로컬 SEO·카톡 견적 오픈 → Q3 B2B 단가 리포트 → Q4 법인 플릿 입찰",
+      "kpis": [
+        "타겟 절감 대상: 2023 지급수수료+외주비 601,516,997원(판관비 32.4%)",
+        "파주·고양(일산)·김포·마포 서북권 차주 직접 유입 퍼널 구축",
+        "카카오톡 채널 3분 사진 견적 · 무료 견인 · 당일 말소 알림"
+      ],
+      "deliverables": [
+        "M1(B2C): KADRA 관허 폐차장 인증 배지 + 4·5등급 노후차 조기폐차·압류말소 가이드 허브",
+        "M2(B2B): 수도권 폐차장·고철상 대상 주간 고철 시세 브리핑 & 투명 계근 정산서 자동 발송",
+        "M3(ESG): 법인·운수사·공공 차량 일괄 매각용 탄소감축·부품 회수율 리포트 패키지"
+      ],
+      "relatedTab": "low_cost_marketing",
+      "relatedLabel": "최저비용 마케팅(0원~) 전략 보기",
+      "sourceIds": ["arch_fs_2023", "arch_strategy_drive", "kadra_scrap_yard"]
+    },
+    {
+      "id": "app-platform",
+      "tabLabel": "03 앱 · 플랫폼 개발",
+      "kicker": "03 / TWO-STAGE APP & PLATFORM ROADMAP",
+      "title": "2026 현장 Field DX 워크북 앱에서 2027 리사이클마켓 v1으로.",
+      "summary": "처음부터 무거운 AI 마켓플레이스를 외주로 띄우지 않고, 1단계로 현장 실무자가 바로 쓰는 PWA/Android 입고·계근·세무대사 앱을 GGHF가 구축해 실데이터를 축적한 뒤, 2단계로 AI 부품·폐배터리 가치평가 및 실시간 경매 플랫폼 ‘리사이클마켓 v1’으로 확장합니다.",
+      "owner": "최경환 (GGHF · 아키텍처/앱 개발) + R&D Lab (AI 비전·백엔드)",
+      "timeline": "Stage 1: 2026 Q2–Q4 Field DX App → Stage 2: 2027 Q1–Q4 리사이클마켓 v1",
+      "kpis": [
+        "Stage 1 목표: 입고→계근→세금계산서 대사 100% 모바일 증빙",
+        "Stage 2 AI 탐지 정확도 목표: 80% 이상 (폐배터리 SOH · 촉매 스키마)",
+        "수익모델: 경매 낙찰 수수료 4–8% + 파트너 SaaS 월 20–99만 원 (2027 거래액 100억)"
+      ],
+      "deliverables": [
+        "Stage 1 (PWA + Android): 카메라 OCR/계근표 입력, 총량·공차·감량 자동검산, 홈택스 수정분 상계",
+        "Stage 2 (리사이클마켓 v1): React Native/Flutter 앱 + NestJS/Go API + 에스크로·배차·전자인계서",
+        "R&D 5,200만 원 예산 집행으로 기술 데이터셋과 벤처기업 나목형 요건 동시 충족"
+      ],
+      "relatedTab": "rnd_dx_budget",
+      "relatedLabel": "R&D 5,200만 원 예산 보기",
+      "sourceIds": ["arch_bizplan_1y", "arch_bizplan_ai", "arch_strategy_drive", "arch_pivot_2026"]
+    },
+    {
+      "id": "youth-ceo",
+      "tabLabel": "04 청년대표 지원·투자",
+      "kicker": "04 / YOUTH CEO GRANTS, LOANS & INVESTMENT",
+      "title": "만 30세(1996.02생) · 창업 7년 골든타임(~2027.05.11) 정밀 공략.",
+      "summary": "1996년 2월생 최성진 대표는 만 39세 이하 청년창업자 요건을 충족하며, 2020년 5월 12일 개업한 리싸이클 컴퍼니는 2027년 5월 11일까지 ‘창업 7년 이내’ 녹색·도약기 특례 구간에 있습니다. 기존 사업자와 신규 AI 법인을 이원화해 출연금·저리융자·보증·투자 사다리를 단계별로 밟습니다.",
+      "owner": "최성진 청년대표 (리싸이클 컴퍼니 / 신규 법인 대표) · 최 대표이사 (시설투자 연계)",
+      "timeline": "2026 상반기 연구소·에코스타트업/도약패키지 → 2026 하반기 벤처·기보·융자 → 2027.05 전 도약 완료",
+      "kpis": [
+        "만 30세(1996.02생) 청년 우대 + 2027.05.11까지 창업 7년 이내 골든타임",
+        "KEITI 미래환경산업육성융자 2차 3,000억 · 경기신보 육성자금 2,000억(+협조 1.8조)",
+        "KOITA 기업부설연구소 + R&D 5,200만 원 → 나목형 벤처확인 → 산학연 Collabo R&D"
+      ],
+      "deliverables": [
+        "Track A (현행 리싸이클 컴퍼니): KEITI 에코스타트업 · 중기부 창업도약패키지 · 기보 청년우대보증(0.3%)",
+        "Track B ((주)새창 & 합작법인): KEITI 미래환경융자 · 경기신보 자금 · 신설 AI법인 중진공 청년전용자금(3년 미만)",
+        "Track C (협력체·투자): KITECH/대학 산학연 Collabo R&D(업력 무관) → 기후테크 AC/VC Seed & TIPS"
+      ],
+      "relatedTab": "youth_public_programs",
+      "relatedLabel": "2027 청년·ESG 지원사업 보기",
+      "sourceIds": ["arch_env_meeting", "keiti_ecostartup", "kstartup_leap", "kibo_youth", "kosmes_youth", "gg_fund", "paju_youth_ordinance", "bizinfo_2027_plan"]
+    }
+  ],
+  "explorerGroups": [
+    {
+      "id": "scrap_unit",
+      "label": "고철 단가 · 운임 실측",
+      "subtitle": "2024년 2분기 리싸이클 컴퍼니 실거래 매입·출하 원장 기반",
+      "unitLabel": "원",
+      "sampleCount": 8,
+      "rangeMin": 148,
+      "rangeMax": 42012190,
+      "note": "막대 길이는 단위별 상대 비교용 정규화 지표입니다. kg당 고철 단가(148~250원), 건당 운임(10만~60만 원), 6월 세금계산서 합계(42,012,190원)를 배지 색상으로 분리했습니다.",
+      "items": [
+        {
+          "name": "고철 최저 매입단가 (4월 일부)",
+          "amount": 148,
+          "displayValue": "147.8원/kg",
+          "barPercent": 18,
+          "scaleType": "unit_price",
+          "scaleLabel": "kg당 단가",
+          "tag": "매입 최저",
+          "detail": "2024.04 J폐차산업 일부 로트 실수량 14,910kg 기준 (원장 147.78원/kg). 감량·이물 조건에 따른 단가 차이 발생.",
+          "sourceId": "arch_scrap_ledger"
+        },
+        {
+          "name": "고철 표준 매입단가 (6월 대다수)",
+          "amount": 200,
+          "displayValue": "190–210원/kg",
+          "barPercent": 38,
+          "scaleType": "unit_price",
+          "scaleLabel": "kg당 단가",
+          "tag": "매입 표준",
+          "detail": "2024.06 매입6 12건(총 183,970kg)의 평균 단가는 194.2원/kg(중량가중 193.74원/kg)으로 190~210원대 형성.",
+          "sourceId": "arch_scrap_ledger"
+        },
+        {
+          "name": "제강사 출하 매출단가 (R리사이클)",
+          "amount": 225,
+          "displayValue": "225원/kg",
+          "barPercent": 52,
+          "scaleType": "unit_price",
+          "scaleLabel": "kg당 단가",
+          "tag": "매출 출하",
+          "detail": "매출장 7건 총 185,480kg 출하 기준 일괄 225원/kg(공급가액 41,733,000원). 6월 매입량 대비 1,510kg 많아 동일 로트 여부를 분리 확인해야 하므로 단순 차액을 확정 마진으로 보지 않습니다.",
+          "sourceId": "arch_scrap_ledger"
+        },
+        {
+          "name": "고철 최고 매입단가 (4월 초기)",
+          "amount": 250,
+          "displayValue": "250원/kg",
+          "barPercent": 62,
+          "scaleType": "unit_price",
+          "scaleLabel": "kg당 단가",
+          "tag": "매입 최고",
+          "detail": "2024.04 초 고품질 생철·압축 스크랩 3건(실수량 15~16.9톤 로트)에 적용된 최고 매입단가.",
+          "sourceId": "arch_scrap_ledger"
+        },
+        {
+          "name": "건당 운반비(운임) 정산 구간",
+          "amount": 600000,
+          "displayValue": "10–60만 원/건",
+          "barPercent": 45,
+          "scaleType": "per_trip",
+          "scaleLabel": "건당 정산",
+          "tag": "별도 운임",
+          "detail": "매입5·6에서 1회 배차당 100,000원~600,000원 별도 정산. 6월 8건 평균 318,750원(합계 2,550,000원, 6월 매입량 배분 가정 시 +13.86원/kg).",
+          "sourceId": "arch_scrap_ledger"
+        },
+        {
+          "name": "6월 고철 매입 공급가액 (12건)",
+          "amount": 35642900,
+          "displayValue": "35,642,900원",
+          "barPercent": 85,
+          "scaleType": "monthly_total",
+          "scaleLabel": "월 합계",
+          "tag": "원장 소계",
+          "detail": "2024.06 고철 실수량 183,970kg 매입 공급가액. 여기에 운임 2,550,000원을 합산하면 세금계산서 공급가액과 일치.",
+          "sourceId": "arch_scrap_ledger"
+        },
+        {
+          "name": "6월 전자세금계산서 공급가액 (26건)",
+          "amount": 38192900,
+          "displayValue": "38,192,900원",
+          "barPercent": 91,
+          "scaleType": "monthly_total",
+          "scaleLabel": "월 합계",
+          "tag": "1원 대사",
+          "detail": "고철 35,642,900원 + 운임 2,550,000원 = 38,192,900원. 수정세금계산서 3건 마이너스 상계 반영 결과.",
+          "sourceId": "arch_tax_june"
+        },
+        {
+          "name": "6월 전자세금계산서 총합계 (VAT 포함)",
+          "amount": 42012190,
+          "displayValue": "42,012,190원",
+          "barPercent": 100,
+          "scaleType": "monthly_total",
+          "scaleLabel": "월 합계",
+          "tag": "세무 확정",
+          "detail": "공급가액 38,192,900원 + 부가가치세 3,819,290원 = 총 합계금액 42,012,190원 (홈택스 조회표 기준).",
+          "sourceId": "arch_tax_june"
+        }
+      ]
+    },
+    {
+      "id": "rnd_dx_budget",
+      "label": "R&D 5,200만 · DX 예산",
+      "subtitle": "나목형 벤처확인 요건(직전 4분기 5,000만 원 이상·매출 5%+) 및 첫 90일 단계 집행 기준",
+      "unitLabel": "원",
+      "sampleCount": 8,
+      "rangeMin": 45000,
+      "rangeMax": 24000000,
+      "rndTotalKrw": 52000000,
+      "note": "리사이클 R&D Lab 5대 연구개발비 합계는 52,000,000원입니다(첫 90일 검증 상한 2,000만 원 선집행 권고). 아래 3건은 실제 도입 검토·지출한 백오피스 DX 기준 실비로 막대 배지가 별도 구분됩니다.",
+      "items": [
+        {
+          "name": "R&D ① 전담 인건비 (2인 × 6개월)",
+          "amount": 24000000,
+          "displayValue": "24,000,000원",
+          "barPercent": 100,
+          "scaleType": "rnd_budget",
+          "scaleLabel": "R&D 예산",
+          "tag": "R&D 46.2%",
+          "isRndBudget": true,
+          "detail": "AI 기반 해체 포인트 탐지 개발자 1인 + 자원 분류 알고리즘 분석가 1인 인건비(월 200만 × 2인 × 6개월). 첫 90일 1,200만 원 상한.",
+          "sourceId": "arch_bizplan_1y"
+        },
+        {
+          "name": "R&D ② 외부 기술협력 · 위탁용역",
+          "amount": 15000000,
+          "displayValue": "15,000,000원",
+          "barPercent": 63,
+          "scaleType": "rnd_budget",
+          "scaleLabel": "R&D 예산",
+          "tag": "R&D 28.8%",
+          "isRndBudget": true,
+          "detail": "한국생산기술연구원(KITECH) 또는 대학 산학협력단과의 폐배터리·비철 선별 공동/위탁기술개발비. 첫 90일 400만 원 상한.",
+          "sourceId": "arch_bizplan_1y"
+        },
+        {
+          "name": "R&D ③ 시제품 및 현장 테스트베드",
+          "amount": 6000000,
+          "displayValue": "6,000,000원",
+          "barPercent": 25,
+          "scaleType": "rnd_budget",
+          "scaleLabel": "R&D 예산",
+          "tag": "R&D 11.5%",
+          "isRndBudget": true,
+          "detail": "리사이클마켓 v1 및 계근·수정세금계산서 검수 MVP 파일럿·현장 해체 실증 비용. 첫 90일 250만 원 상한.",
+          "sourceId": "arch_bizplan_ai"
+        },
+        {
+          "name": "R&D ④ 영상분석 장비 · 센서 구입",
+          "amount": 5000000,
+          "displayValue": "5,000,000원",
+          "barPercent": 21,
+          "scaleType": "rnd_budget",
+          "scaleLabel": "R&D 예산",
+          "tag": "R&D 9.6%",
+          "isRndBudget": true,
+          "detail": "고해상도 촬영 카메라, 배터리 진단·열화상 센서, 현장 태블릿·스캐너 하드웨어. 첫 90일 100만 원 상한.",
+          "sourceId": "arch_bizplan_1y"
+        },
+        {
+          "name": "R&D ⑤ SW 라이선스 · AI 클라우드",
+          "amount": 2000000,
+          "displayValue": "2,000,000원",
+          "barPercent": 9,
+          "scaleType": "rnd_budget",
+          "scaleLabel": "R&D 예산",
+          "tag": "R&D 3.8%",
+          "isRndBudget": true,
+          "detail": "비전 모델 학습 GPU 클라우드, Git/API 호스팅, 협업 및 데이터 라벨링 툴 구독. 첫 90일 50만 원 상한.",
+          "sourceId": "arch_bizplan_ai"
+        },
+        {
+          "name": "멘토링 · 매니징 파트타임 계약 (월 16h)",
+          "amount": 690000,
+          "displayValue": "690,000원/월",
+          "barPercent": 14,
+          "scaleType": "op_cost",
+          "scaleLabel": "DX 실비",
+          "tag": "실집행",
+          "isRndBudget": false,
+          "detail": "2025.11.19~2026.03.20 (4개월, 주 4시간 자율유연근무). R&D 인정비목과 별도 분리 관리.",
+          "sourceId": "arch_contract_leeds"
+        },
+        {
+          "name": "Mac-Win 크로스실무 환경 (Parallels 3건)",
+          "amount": 214500,
+          "displayValue": "214,500원 (3건)",
+          "barPercent": 7,
+          "scaleType": "op_cost",
+          "scaleLabel": "DX 실비",
+          "tag": "실집행",
+          "isRndBudget": false,
+          "detail": "홈택스/이카운트/엑셀-액세스 구동을 위한 Mac용 Windows 가상화 3회 결제 영수증 실비(85,000 + 84,000 + 45,500원).",
+          "sourceId": "arch_contract_leeds"
+        },
+        {
+          "name": "ECount ERP 클라우드 월 이용료",
+          "amount": 45000,
+          "displayValue": "월 3–5만 원 (가입비 22만)",
+          "barPercent": 5,
+          "scaleType": "op_cost",
+          "scaleLabel": "권장 SaaS",
+          "tag": "권장 SaaS",
+          "isRndBudget": false,
+          "detail": "계정 수 무제한으로 회계·급여·재고·엑셀 연동을 통합 제공(2024.09.12 ERP 회의록 기준).",
+          "sourceId": "arch_erp_crm"
+        }
+      ]
+    },
+    {
+      "id": "youth_public_programs",
+      "label": "청년대표·ESG 지원사업 (2027)",
+      "subtitle": "2026.12.30 기준 최신 공고·파주시 조례 제2456호 반영 (업력 기준일 개별 확인 필수)",
+      "unitLabel": "원",
+      "sampleCount": 8,
+      "rangeMin": 100000000,
+      "rangeMax": 2000000000000,
+      "keitiLoanTotalKrw": 300000000000,
+      "note": "막대 길이는 성격별 상대 비교 지표입니다. 기업당 한도(출연·보증·융자)와 전체 공고 예산(도약·초기·경기)을 배지로 분리했으며, 접수 일정·세부 한도는 각 기관 정식 공고 원문을 재확인하세요.",
+      "items": [
+        {
+          "name": "① KEITI 미래환경기업 육성 (구 에코스타트업 · 도약)",
+          "amount": 100000000,
+          "displayValue": "최대 1억 원 · 26.12.30~27.02.01",
+          "barPercent": 36,
+          "scaleType": "grant_est",
+          "scaleLabel": "기업당 출연 한도",
+          "tag": "즉시 접수 중",
+          "detail": "2027년부터 에코스타트업 등이 ‘미래환경기업 육성 지원사업’으로 통합. 도약트랙(공고일 기준 7년 이내)은 최대 1억 원, 씨앗(예비) 6,000만 원, 확장(TRL 6+) 최대 5억 원/2년. 2026.12.30~2027.02.01 16:00 에코스퀘어 접수.",
+          "sourceId": "keiti_ecostartup"
+        },
+        {
+          "name": "② 중기부 창업도약패키지 (2027 통합공고)",
+          "amount": 58500000000,
+          "displayValue": "신규 585억 원 · 2027.01 공고",
+          "barPercent": 64,
+          "scaleType": "public_pool",
+          "scaleLabel": "전체 공고 예산",
+          "tag": "업력 3–7년",
+          "detail": "2026.12.24 중기부 통합공고(제2026-693호, 전체 4조 6,943억 원) 기준 업력 3년 초과~7년 이내 도약기 기업 대상. 2027년 1월 세부 공고 예정. 리싸이클 컴퍼니(2020.05.12 개업) 2027.05.11 전 핵심 트랙.",
+          "sourceId": "bizinfo_2027_plan"
+        },
+        {
+          "name": "③ 초기창업패키지 · 청창사 (신설 SW법인)",
+          "amount": 46920000000,
+          "displayValue": "초기 신규 469.2억 · 2027.01/03",
+          "barPercent": 58,
+          "scaleType": "public_pool",
+          "scaleLabel": "전체 공고 예산",
+          "tag": "업력 3년 미만",
+          "detail": "신설 AI/SW 법인(ScrapLedger 등, 기존 업종과 비중복)용 트랙. 초기창업패키지는 2027.01, 청년창업사관학교는 2027.03 공고 예정. 구 예비창업패키지는 ‘모두의 창업 프로젝트’(4,221억 원, 2~3월 예정)로 개편.",
+          "sourceId": "kstartup_leap"
+        },
+        {
+          "name": "④ 기술보증기금 청년창업기업 우대보증",
+          "amount": 300000000,
+          "displayValue": "최대 3억 · 보증료 0.3% 고정",
+          "barPercent": 42,
+          "scaleType": "loan_cap",
+          "scaleLabel": "기업당 보증 한도",
+          "tag": "7년 이내 확대",
+          "detail": "기존 5년 이내에서 창업 후 7년 이내 기술창업기업(만 17~39세)으로 확대. 보증비율 기본 95%+, 고정 보증료율 연 0.3%(은행 협약 시 추가 감면 가능). 심사·실행 기간을 고려해 2027.01 상담 권장.",
+          "sourceId": "kibo_youth"
+        },
+        {
+          "name": "⑤ 중진공 청년전용창업자금 (3년 미만)",
+          "amount": 200000000,
+          "displayValue": "일반 1억 / 제조·중점 2억 · 연 2.5%",
+          "barPercent": 38,
+          "scaleType": "loan_cap",
+          "scaleLabel": "기업당 융자 한도",
+          "tag": "고정금리 2.5%",
+          "detail": "만 39세 이하·업력 3년 미만 원칙(2027년 운용계획에 따라 우수 추천·시설자금 한도 등 개편 확인 필요). 운전자금 6년(거치 3년), 시설자금 10년 이내 직접 대출. 신설 SW법인 또는 적격 특례 트랙으로 분리 접근.",
+          "sourceId": "kosmes_youth"
+        },
+        {
+          "name": "⑥ KEITI 미래환경산업육성융자 (2027 1차)",
+          "amount": 10000000000,
+          "displayValue": "시설 100억 / 운전 10억 · 02.02~04",
+          "barPercent": 72,
+          "scaleType": "loan_cap",
+          "scaleLabel": "건당 융자 한도",
+          "tag": "보수적 검토",
+          "detail": "2027.01.04 공고 예정, 02.02 10:00~02.04 18:00 접수(성장기반자금은 02.02 17:00 마감). (주)새창 부채비율 239%·이자 1.58억(>순익 1.00억)을 감안해 대규모 EV 설비융자는 보류하고 소규모 필수 설비만 선별 검토.",
+          "sourceId": "arch_env_meeting"
+        },
+        {
+          "name": "⑦ 경기도 육성자금 & 파주시 청년기업 조례",
+          "amount": 2000000000000,
+          "displayValue": "경기 2조 + 파주 조례 제2456호",
+          "barPercent": 100,
+          "scaleType": "public_pool",
+          "scaleLabel": "전체 공고 예산",
+          "tag": "26.12.28 시행",
+          "detail": "경기도 중소기업육성자금(기금 2,000억+협조융자 1.8조)과 더불어 2026.12.28 파주시보 제2572호로 「파주시 청년기업 육성 및 지원 조례」(제2456호)가 공포·시행. 파주 소재 19~39세 청년 단독 경영 중소기업 대상 인증·DX·우선구매 근거 마련.",
+          "sourceId": "paju_youth_ordinance"
+        },
+        {
+          "name": "⑧ 순환자원 인정·품질인증 + 산학연 R&D",
+          "amount": 400000000,
+          "displayValue": "ESG 규제면제 + 업력무관 R&D",
+          "barPercent": 50,
+          "scaleType": "grant_est",
+          "scaleLabel": "인증·협력 R&D",
+          "tag": "ESG·나목형",
+          "detail": "기후에너지환경부 순환자원 인정 취득 시 고철·비철·재사용 부품의 폐기물 규제 면제 및 순환자원 품질인증/GR 인증·공공 의무구매 연계. 산학연 Collabo R&D는 업력 무관, 벤처 나목형(R&D 5,000만+/매출 5%+/심사 45일)은 창업지원과 분리 관리.",
+          "sourceId": "mcee_circular_resource"
+        }
+      ]
+    },
+    {
+      "id": "low_cost_marketing",
+      "label": "최저비용 마케팅 (0원~)",
+      "subtitle": "외부 브로커 수수료(3.14억) 의존을 끊는 (주)새창 무료·소액 로컬 직유입 채널",
+      "unitLabel": "원",
+      "sampleCount": 7,
+      "rangeMin": 0,
+      "rangeMax": 2500000,
+      "note": "무료 등록·오가닉 채널 5종(0원)으로 검색·채팅 직유입 퍼널을 먼저 깔고, 70만~250만 원대 파주·서북권 현장 파일럿으로 B2B/B2C 고정 물량을 검증합니다.",
+      "items": [
+        {
+          "name": "① 네이버 스마트플레이스 · 롱테일 블로그 SEO",
+          "amount": 0,
+          "displayValue": "0원 (자체 운영)",
+          "barPercent": 28,
+          "scaleType": "free_channel",
+          "scaleLabel": "0원 · 오가닉",
+          "tag": "검색 신뢰",
+          "detail": "‘파주 폐차장’, ‘운정 조기폐차’, ‘문산 법인폐차’, ‘압류차 폐차’ 등 세부 키워드와 KADRA 관허 번호·필요서류 도식 블로그 글을 플레이스와 연동해 검색 직유입 확보.",
+          "sourceId": "kadra_scrap_yard"
+        },
+        {
+          "name": "② 당근마켓 비즈프로필 · 동네 채팅 견적",
+          "amount": 0,
+          "displayValue": "0원 (유료광고 선택)",
+          "barPercent": 28,
+          "scaleType": "free_channel",
+          "scaleLabel": "0원 · 로컬",
+          "tag": "반경 타겟",
+          "detail": "파주 운정·교하·일산·김포 주민 대상 조기폐차 기간 안내·원스톱 무료 견인 소식 게시. 전화 부담을 낮춘 1:1 채팅 문의와 단골 확보(유료 광고는 60만 원 테스트 선택).",
+          "sourceId": "arch_strategy_drive"
+        },
+        {
+          "name": "③ 카카오톡 채널 3분 사진견적 · 자동 알림톡",
+          "amount": 0,
+          "displayValue": "0원 (채널 기본)",
+          "barPercent": 32,
+          "scaleType": "free_channel",
+          "scaleLabel": "0원 · 전환",
+          "tag": "이탈 방지",
+          "detail": "차량 사진 3장+촉매 유무 4문항 사전 체크 챗봇으로 허위 감가 분쟁을 차단하고, 상차→계근표→말소증명서 4단계 안내로 지인 추천(바이럴) 루프 구축.",
+          "sourceId": "arch_strategy_drive"
+        },
+        {
+          "name": "④ 구글 비즈니스 프로필 (GBP) · 리뷰 루프",
+          "amount": 0,
+          "displayValue": "0원 (무료 등록)",
+          "barPercent": 24,
+          "scaleType": "free_channel",
+          "scaleLabel": "0원 · 지도",
+          "tag": "지도 상단",
+          "detail": "24시간 상담·무료 견인·당일 말소·관허 직거래 표기 후, 말소 완료 차주에게 문자/카톡 리뷰 요청으로 지도 검색 신뢰도 강화.",
+          "sourceId": "kadra_scrap_yard"
+        },
+        {
+          "name": "⑤ 유튜브 쇼츠 · 투명 계근 15~30초 숏폼",
+          "amount": 0,
+          "displayValue": "0원 (스마트폰 촬영)",
+          "barPercent": 34,
+          "scaleType": "free_channel",
+          "scaleLabel": "0원 · 확산",
+          "tag": "알고리즘",
+          "detail": "‘견인비 요구하는 불법 업체 거르는 법’, ‘조기폐차 실수 3가지’, 실제 계근·해체 타임랩스 영상을 올리고 고정 댓글로 카톡 직거래 링크 연결.",
+          "sourceId": "arch_strategy_drive"
+        },
+        {
+          "name": "⑥ 백홀 공차방 · 감가 제로 실명보증 파일럿",
+          "amount": 1200000,
+          "displayValue": "70만~120만 원 (4주)",
+          "barPercent": 62,
+          "scaleType": "pilot_budget",
+          "scaleLabel": "소액 파일럿",
+          "tag": "ROI 실증",
+          "detail": "Agent 3 제안: 기존 파트너 5곳 복화운송 유류권 테스트(70만 원/4주) + 당근 로컬 광고·외곽 농협/주유소 안내물 기반 96년생 대표 실명 부당감가 0원 보증 캠페인(120만 원/4주).",
+          "sourceId": "arch_scrap_ledger"
+        },
+        {
+          "name": "⑦ 산단 클린박스 · 정비소 그린파츠 · 오픈 야드",
+          "amount": 2500000,
+          "displayValue": "90만~250만 원 (6주)",
+          "barPercent": 100,
+          "scaleType": "pilot_budget",
+          "scaleLabel": "현장 파일럿",
+          "tag": "B2B·ESG",
+          "detail": "파주 산단 5곳 클린박스(180만), 1·2급 정비소 10곳 QR 부품 배송·역회수(250만), 법인 ESG 리포트 샘플북(90만), 휴무일 예약제 오픈 야드 파주(150만)로 고비용 검색광고 대체.",
+          "sourceId": "paju_youth_ordinance"
+        }
+      ]
+    }
+  ],
+  "youthTimeline": [
+    {
+      "phase": "STEP 1 · 2026.12–2027.01",
+      "window": "D-132 ~ D-100",
+      "title": "미래환경기업 육성(도약) 접수 & 무료 직유입 오픈",
+      "detail": "2026.12.30~2027.02.01 KEITI 접수, 창업도약패키지·기보 청년우대보증 준비, 네이버·당근·카톡·구글 0원 퍼널 가동"
+    },
+    {
+      "phase": "STEP 2 · 2027.01–02",
+      "window": "90일 검증 D1–60",
+      "title": "1원 대사·감량 합의 MVP & 파주 로컬 파일럿",
+      "detail": "결함 10/10 주입 시험·새창 입고 20건 실증(추가입력 ≤45초), 클린박스 5곳·정비소 10곳·백홀 공차방 가동"
+    },
+    {
+      "phase": "STEP 3 · 2027.03–05.11",
+      "window": "7년 만료 분기점",
+      "title": "유료 고객 1곳 실입금 검증 & 7년 트랙 마감",
+      "detail": "외부 사업장 월 20만 원 실입금·실톤당 운임 3% 절감 확인, 2027.05.11 만료 전 리싸이클 컴퍼니 지원사업 협약 마무리"
+    },
+    {
+      "phase": "STEP 4 · 2027.05+",
+      "window": "이원화 확장",
+      "title": "신설 SW법인(3년 미만)·순환자원 인증·TIPS 검토",
+      "detail": "비중복 SW 법인으로 중진공 청년자금(2.5%)·초기창업·청창사 진입, (주)새창 순환자원 인정·Collabo R&D 병행"
+    }
+  ],
+  "portfolio3Axis": [
+    {
+      "entity": "리싸이클 컴퍼니",
+      "window": "~2027.05.11 · 7년 트랙",
+      "accent": "lime",
+      "headline": "그린파츠 QR 커머스 + 감가 제로 직유입 + 산단 클린박스",
+      "description": "90일 미판매 부품은 자동 고철화해 재고 적체(12.23억 위험)를 차단하고, 외장·등화류부터 정비소 당일배송·역회수 루프를 구축합니다.",
+      "metrics": ["클린박스 5곳 (180만 파일럿)", "정비소 10곳·부품 40건 (250만)", "KEITI 미래환경기업 도약 (~02.01)"],
+      "sourceIds": ["keiti_ecostartup", "bizinfo_2027_plan", "paju_youth_ordinance"]
+    },
+    {
+      "entity": "(주)새창",
+      "window": "첫 실증처 · 보수적 재무 운용",
+      "accent": "ink",
+      "headline": "서북권 백홀 공차 공유 + 그린 플릿 ESG 리포트",
+      "description": "이자비용(1.58억)이 순이익(1.00억)보다 크고 부채비율이 약 239%인 제약을 반영해, 대규모 EV 설비융자 대신 운반비(4.32억) 절감과 ESG 법인 직거래에 집중합니다.",
+      "metrics": ["백홀 왕복 매칭 10회+ (70만)", "동일 구간 실톤당 운임 3%+ 절감", "법인 5곳+ ESG 샘플북 미팅 (90만)"],
+      "sourceIds": ["arch_fs_2023", "arch_scrap_ledger", "mcee_circular_resource"]
+    },
+    {
+      "entity": "신설 SW / AI 법인",
+      "window": "업력 3년 미만 · 청년전용 그릇",
+      "accent": "navy",
+      "headline": "‘계근부터 월마감까지’ 1원 대사·감량 합의 SaaS",
+      "description": "기존 고철·폐차 업종과 업종·자산·인력을 완전히 분리한 응용 SW 법인으로, 이카운트·계근앱이 비워 둔 감량·분할 운임·수정증빙 불일치 설명에 특화합니다.",
+      "metrics": ["첫 90일 R&D 2,000만 상한", "외부 비관계 월 20만 실입금 1곳+", "중진공 청년자금(2.5%)·초기창업·TIPS"],
+      "sourceIds": ["kosmes_youth", "kstartup_leap", "venturein_b"]
+    }
+  ],
+  "validation90d": [
+    {
+      "phase": "D1–30 · 2027.01",
+      "title": "기준 원장 & 결함 10/10 시험",
+      "budget": "예산 상한 600만",
+      "goal": "6월 원본 26건·수정 3건 근거 확인, 결함 주입 10/10 탐지·정상 오차단 0건, 외부 5개사 담당자 인터뷰",
+      "owners": "최성진(원본·면담) · 최경환(검수기) · 최 대표이사(승인권)"
+    },
+    {
+      "phase": "D31–60 · 2027.02",
+      "title": "현장 병행 & 오프라인 복원 시험",
+      "budget": "예산 상한 700만",
+      "goal": "새창 1개 라인 입고 20건+ 병행, 증빙 완결률 ≥90%, 추가 입력 중앙값 ≤45초, 재전송 10회 유실·중복 0건",
+      "owners": "최성진(현장 2명 조율) · 최경환(PWA/CSV) · 최 대표이사(보류 검토)"
+    },
+    {
+      "phase": "D61–90 · 2027.03",
+      "title": "외부 유료 검증 & 배차 비교표",
+      "budget": "예산 상한 700만",
+      "goal": "독립 외부 2곳 마감 차이 0원·검수시간 ≥40% 단축·최소 1곳 월 20만 원 실입금, 배차 각 10건 실톤당 운임 ≥3% 절감",
+      "owners": "최성진(유료 제안) · 최경환(교차시간 측정) · 최 대표이사(투자 승인)"
+    }
+  ],
+  "crossCheckNotes": [
+    {
+      "tag": "벤처 나목형",
+      "title": "2027.05.11 전 취득 전제 금지",
+      "detail": "직전 4개 분기 인정 R&D 5,000만+ 및 매출 5%+(매출 상한 10.4억, 심사 45일 이내). 창업지원 접수와 반드시 분리합니다.",
+      "sourceId": "venturein_b"
+    },
+    {
+      "tag": "마진 해석",
+      "title": "6월 17.4원/kg는 확정 마진 아님",
+      "detail": "출하 185,480kg이 매입 183,970kg보다 1,510kg 많아 동일 로트 여부가 불명이며, (주)새창·리싸이클 컴퍼니 실적을 분리합니다.",
+      "sourceId": "arch_scrap_ledger"
+    },
+    {
+      "tag": "재무 레버리지",
+      "title": "대규모 설비 융자 보수적 보류",
+      "detail": "2023년 이자비용(1.58억) > 순이익(1.00억), 부채비율 239%, 재고 34.4%. 출연금·청년우대보증 위주로 운용합니다.",
+      "sourceId": "arch_fs_2023"
+    },
+    {
+      "tag": "SaaS 가격",
+      "title": "월 20만 원 회수에 월 8시간 절감",
+      "detail": "시급 2.5만 원 가정 시 월 26건 사업장은 건당 18.5분 절감이 필요합니다. 월 100건+ 사업장이나 건별 과금을 우선 검증합니다.",
+      "sourceId": "arch_tax_june"
+    },
+    {
+      "tag": "법령 게이트",
+      "title": "5대 규제·중복수혜 사전 확인",
+      "detail": "운송주선 허가(백홀), 순환자원 인정(산단), 재사용 제한 부품(제동·조향·에어백 제외), 세무사법(신고 대행 불가), 법인 쪼개기 금지.",
+      "sourceId": "mcee_circular_resource"
+    }
+  ],
+  "sources": [
+    {
+      "id": "arch_fs_2020_2022",
+      "number": "01",
+      "title": "(주)새창 제2·3기 재무제표 (2020–2021)",
+      "publisher": "내부 아카이브 (재무제표 요약)",
+      "meta": "매출 21.38억 → 50.59억 · 재무상태표/손익계산서",
+      "kind": "재무 원자료",
+      "url": "#market"
+    },
+    {
+      "id": "arch_fs_2023",
+      "number": "02",
+      "title": "(주)새창 제4·5기 재무제표 (2022–2023)",
+      "publisher": "내부 아카이브 (재무제표 요약)",
+      "meta": "매출 94.03억 → 77.64억 · 판관비 18.57억 세부",
+      "kind": "재무 원자료",
+      "url": "#market"
+    },
+    {
+      "id": "arch_scrap_ledger",
+      "number": "03",
+      "title": "리싸이클 컴퍼니 매입매출 분석현황 (2024.04–06)",
+      "publisher": "내부 아카이브 (고철 원장 대사본)",
+      "meta": "4~6월 매입 892톤 · 6월 고철 35,642,900원 + 운임 2,550,000원",
+      "kind": "현장 원장",
+      "url": "#market"
+    },
+    {
+      "id": "arch_tax_june",
+      "number": "04",
+      "title": "매입 전자(수정)세금계산서 목록 (2024.06, 26건)",
+      "publisher": "내부 아카이브 (홈택스 조회표 요약)",
+      "meta": "공급가액 38,192,900원 · 합계 42,012,190원 (비식별 처리)",
+      "kind": "세무 증빙",
+      "url": "#market"
+    },
+    {
+      "id": "arch_erp_crm",
+      "number": "05",
+      "title": "ECount ERP & Salesforce CRM 도입 실사 회의록",
+      "publisher": "LEEDS 회의록 (2024.09.12–14)",
+      "meta": "이카운트 월 3–5만 원 vs 세일즈포스 파트너 파이프라인 분리",
+      "kind": "DX 실사",
+      "url": "#strategy"
+    },
+    {
+      "id": "arch_bizplan_1y",
+      "number": "06",
+      "title": "리사이클 새창 1년 미래 계획안 (벤처 나목형)",
+      "publisher": "내부 기획서 (R&D Lab · 5,200만 원 예산)",
+      "meta": "기업부설연구소 · R&D 5,200만 원 · 2026 마일스톤",
+      "kind": "사업계획",
+      "url": "#programs"
+    },
+    {
+      "id": "arch_bizplan_ai",
+      "number": "07",
+      "title": "친환경 폐차 플랫폼 ‘리사이클마켓’ 사업계획서",
+      "publisher": "내부 기획서 (0822 버전)",
+      "meta": "AI 영상인식 · 경매 수수료 4–8% · SaaS 월 20–99만 원",
+      "kind": "플랫폼 설계",
+      "url": "#strategy"
+    },
+    {
+      "id": "arch_strategy_drive",
+      "number": "08",
+      "title": "(주)새창 2025년 하반기 및 2026년 미래 전략",
+      "publisher": "Google Drive 공유 폴더 (new_windowSJ_Managing)",
+      "meta": "디지털 전환 · 폐배터리/희소금속 다각화 · 글로벌 전략",
+      "kind": "공유 문서",
+      "url": "https://drive.google.com/drive/folders/1_TQmP3zx_bdVWQgVMIWdI1VQUOUyBqvQ?usp=sharing"
+    },
+    {
+      "id": "arch_env_meeting",
+      "number": "09",
+      "title": "환경부 미래환경산업육성융자 · 경기신보 정책자금 공고",
+      "publisher": "KEITI · 경기신용보증재단 (2025.04.29 미팅 자료)",
+      "meta": "미래환경융자 2차 3,000억 · 경기 육성자금 2조",
+      "kind": "정책 공고",
+      "url": "https://www.ecosq.or.kr"
+    },
+    {
+      "id": "arch_contract_leeds",
+      "number": "10",
+      "title": "LEEDS 업무·멘토링 계약서 & 거래 원장 · 영수증",
+      "publisher": "내부 아카이브 (2024–2026)",
+      "meta": "월 16h/69만 원 계약, Parallels 3건, Android 서명키",
+      "kind": "운영 거버넌스",
+      "url": "#strategy"
+    },
+    {
+      "id": "arch_pivot_2026",
+      "number": "11",
+      "title": "2026.02.16 설날 업무 방향 전환 회의록",
+      "publisher": "내부 회의록 (3자 합의 인포그래픽/슬라이드)",
+      "meta": "금융·해외 프로젝트 중단 → 현장 폐품·전산 DX 집중",
+      "kind": "전략 피벗",
+      "url": "#strategy"
+    },
+    {
+      "id": "keiti_ecostartup",
+      "number": "12",
+      "title": "KEITI 에코스퀘어 · 미래환경기업 육성 (구 에코스타트업)",
+      "publisher": "한국환경산업기술원 · 기후에너지환경부",
+      "meta": "도약(7년 이내) 최대 1억 · 2026.12.30~2027.02.01 16:00 접수",
+      "kind": "공공 포털",
+      "url": "https://www.ecosq.or.kr"
+    },
+    {
+      "id": "kstartup_leap",
+      "number": "13",
+      "title": "K-Startup 창업도약패키지 · 벤처확인시스템(벤처인)",
+      "publisher": "중소벤처기업부 · 창업진흥원",
+      "meta": "업력 3–7년 도약기 지원 및 연구개발유형(나목형) 벤처확인",
+      "kind": "공공 포털",
+      "url": "https://www.k-startup.go.kr"
+    },
+    {
+      "id": "kibo_youth",
+      "number": "14",
+      "title": "기술보증기금(KIBO) 청년창업기업 우대보증",
+      "publisher": "기술보증기금",
+      "meta": "만 17–39세 창업 7년 이내 확대 · 최대 3억 · 보증료 0.3% 고정",
+      "kind": "정책 보증",
+      "url": "https://www.kibo.or.kr"
+    },
+    {
+      "id": "kosmes_youth",
+      "number": "15",
+      "title": "중소벤처기업진흥공단(KOSME) 청년전용창업자금",
+      "publisher": "중소벤처기업진흥공단",
+      "meta": "만 39세 이하 3년 미만 · 일반 1억/제조·중점 2억 · 연 2.5% 고정",
+      "kind": "정책 금융",
+      "url": "https://www.kosmes.or.kr"
+    },
+    {
+      "id": "gg_fund",
+      "number": "16",
+      "title": "경기도 중소기업육성자금 · 경기신용보증재단",
+      "publisher": "경기도 · 경기신용보증재단",
+      "meta": "기금 2,000억 + 협조융자 1조 8,000억 (파주 기업 연계)",
+      "kind": "지역 금융",
+      "url": "https://g-money.gg.go.kr"
+    },
+    {
+      "id": "smtech_collabo",
+      "number": "17",
+      "title": "중소기업 기술개발 종합관리시스템(SMTECH) & KOITA",
+      "publisher": "중기부 · 한국산업기술진흥협회",
+      "meta": "산학연 Collabo R&D(업력 무관) 및 기업부설연구소 신고",
+      "kind": "R&D 협력",
+      "url": "https://www.smtech.go.kr"
+    },
+    {
+      "id": "kadra_scrap_yard",
+      "number": "18",
+      "title": "한국자동차해체재활용업협회(KADRA)",
+      "publisher": "한국자동차해체재활용업협회",
+      "meta": "등록 폐차장 인증 확인 및 전국 해체재활용 통계",
+      "kind": "협회 공식",
+      "url": "https://www.kadra.or.kr"
+    },
+    {
+      "id": "venturein_b",
+      "number": "19",
+      "title": "벤처확인시스템 연구개발유형(나목) 요건 안내",
+      "publisher": "중소벤처기업부 · 벤처인",
+      "meta": "직전 4분기 R&D 5,000만 원+ · 매출 5%+ · 처리 45일 이내",
+      "kind": "인증 기준",
+      "url": "https://www.smes.go.kr/venturein/institution/requireGuide?rgCd=B"
+    },
+    {
+      "id": "paju_youth_ordinance",
+      "number": "20",
+      "title": "파주시 청년기업 육성 및 지원 조례 (제2456호)",
+      "publisher": "파주시청 · 파주시보 제2572호 (2026.12.28)",
+      "meta": "19~39세 청년 단독경영 중소기업 인증·DX·우선구매 근거",
+      "kind": "지자체 조례",
+      "url": "https://www.paju.go.kr"
+    },
+    {
+      "id": "bizinfo_2027_plan",
+      "number": "21",
+      "title": "2027년 중앙·지방 창업지원사업 통합공고 (제2026-693호)",
+      "publisher": "중소벤처기업부 · 기업마당",
+      "meta": "총 4조 6,943억 · 초기 469.2억 / 도약 585억 / 모두의 창업 개편",
+      "kind": "통합 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128529"
+    },
+    {
+      "id": "mcee_circular_resource",
+      "number": "22",
+      "title": "순환자원 인정 제도 · 품질인증 & 녹색인증 연계",
+      "publisher": "기후에너지환경부 · 한국환경산업기술원",
+      "meta": "고철·비철·재사용 부품 폐기물 규제 면제 및 ESG·공공구매 연계",
+      "kind": "환경 제도",
+      "url": "https://www.mcee.go.kr"
+    }
+  ]
+}
