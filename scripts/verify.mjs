@@ -102,7 +102,12 @@ for (const group of data.explorerGroups) {
 assert.equal(data.youthTimeline.length, 4, 'Expected 4 steps in youthTimeline');
 assert.equal(data.portfolio3Axis.length, 3, 'Expected 3 entities in portfolio3Axis');
 assert.equal(data.validation90d.length, 3, 'Expected 3 phases in validation90d');
-assert(data.crossCheckNotes.length >= 5, 'Expected at least 5 crossCheckNotes');
+assert.equal(data.crossCheckNotes.length, 6, 'Expected 6 crossCheckNotes');
+assert.equal(data.meeting1Round.stressTests.length, 6, 'Expected 6 stressTests');
+assert.equal(data.meeting1Round.bannedClaims.length, 5, 'Expected 5 bannedClaims');
+assert.equal(data.meeting1Round.doTop3.length, 3, 'Expected 3 doTop3');
+assert.equal(data.meeting1Round.dontTop3.length, 3, 'Expected 3 dontTop3');
+assert.equal(data.meeting1Round.safeTemplates.length, 3, 'Expected 3 safeTemplates');
 
 // 7. HTML & SVG fallback headline parity derived from JSON
 const nf = new Intl.NumberFormat('ko-KR');
@@ -120,6 +125,9 @@ const expectedHtmlLiterals = [
   `${(yr2023.sga / 1e8).toFixed(2)}억`,
   '5,200만',
   '2027.05.11',
+  '2027.01.18',
+  '제57조의2',
+  '7년 미만',
   ...rec.partners.map((p) => nf.format(p.supplyKrw)),
 ];
 for (const expectedLiteral of expectedHtmlLiterals) {

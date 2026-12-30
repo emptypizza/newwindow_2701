@@ -451,6 +451,122 @@ function hydrateStrategyBands(data) {
       checkList.appendChild(item);
     }
   }
+
+  // 5. Round 1 Idea Meeting Summary
+  const m = data.meeting1Round;
+  if (!m) return;
+
+  const stressBody = $('#meeting-stress-body');
+  if (stressBody && Array.isArray(m.stressTests)) {
+    stressBody.replaceChildren();
+    for (const row of m.stressTests) {
+      const tr = document.createElement('tr');
+      const tdItem = document.createElement('td');
+      tdItem.textContent = row.item;
+      const tdRisk = document.createElement('td');
+      tdRisk.textContent = row.hiddenRisk;
+      const tdDown = document.createElement('td');
+      tdDown.className = 'is-downside';
+      tdDown.textContent = row.downside;
+      const tdGate = document.createElement('td');
+      tdGate.textContent = row.gate;
+      tr.append(tdItem, tdRisk, tdDown, tdGate);
+      stressBody.appendChild(tr);
+    }
+  }
+
+  const doList = $('#meeting-do-list');
+  if (doList && Array.isArray(m.doTop3)) {
+    doList.replaceChildren(...m.doTop3.map((txt) => {
+      const li = document.createElement('li');
+      li.textContent = txt;
+      return li;
+    }));
+  }
+
+  const dontList = $('#meeting-dont-list');
+  if (dontList && Array.isArray(m.dontTop3)) {
+    dontList.replaceChildren(...m.dontTop3.map((txt) => {
+      const li = document.createElement('li');
+      li.textContent = txt;
+      return li;
+    }));
+  }
+
+  const bannedList = $('#meeting-banned-list');
+  if (bannedList && Array.isArray(m.bannedClaims)) {
+    bannedList.replaceChildren();
+    for (const b of m.bannedClaims) {
+      const row = document.createElement('div');
+      row.className = 'banned-row';
+      const bad = document.createElement('span');
+      bad.className = 'banned-bad';
+      bad.textContent = b.bad;
+      const arrow = document.createElement('span');
+      arrow.className = 'banned-arrow';
+      arrow.setAttribute('aria-hidden', 'true');
+      arrow.textContent = '→';
+      const safe = document.createElement('span');
+      safe.className = 'banned-safe';
+      safe.textContent = b.safe;
+      row.append(bad, arrow, safe);
+      bannedList.appendChild(row);
+    }
+  }
+
+  const tmplList = $('#meeting-templates');
+  if (tmplList && Array.isArray(m.safeTemplates)) {
+    tmplList.replaceChildren();
+    m.safeTemplates.forEach((tpl, idx) => {
+      const details = document.createElement('details');
+      details.className = 'template-card';
+      if (idx === 0) details.open = true;
+
+      const summary = document.createElement('summary');
+      const titleSpan = document.createElement('span');
+      titleSpan.textContent = tpl.title;
+      const tag = document.createElement('span');
+      tag.className = 'template-tag';
+      tag.textContent = tpl.tag;
+      summary.append(titleSpan, tag);
+
+      const wrap = document.createElement('div');
+      wrap.className = 'template-body-wrap';
+      const pre = document.createElement('pre');
+      pre.className = 'template-pre';
+      pre.textContent = tpl.body;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'copy-btn';
+      btn.textContent = '문구 복사';
+      btn.addEventListener('click', async () => {
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(tpl.body);
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = tpl.body;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            ta.remove();
+          }
+          btn.textContent = '복사 완료';
+          btn.classList.add('is-copied');
+          setTimeout(() => {
+            btn.textContent = '문구 복사';
+            btn.classList.remove('is-copied');
+          }, 1800);
+        } catch {
+          btn.textContent = '직접 선택해 복사';
+        }
+      });
+
+      wrap.append(pre, btn);
+      details.append(summary, wrap);
+      tmplList.appendChild(details);
+    });
+  }
 }
 
 function hydrateSourcesList(data) {
