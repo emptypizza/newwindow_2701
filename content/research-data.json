@@ -299,7 +299,7 @@
         "M3(ESG): 법인·운수사·공공 차량 일괄 매각용 탄소감축·부품 회수율 리포트 패키지"
       ],
       "relatedTab": "low_cost_marketing",
-      "relatedLabel": "최저비용 마케팅(0원~) 전략 보기",
+      "relatedLabel": "저가 가성비 마케팅 전략 보기",
       "sourceIds": ["arch_fs_2023", "arch_strategy_drive", "kadra_scrap_yard"]
     },
     {
@@ -660,21 +660,21 @@
     },
     {
       "id": "low_cost_marketing",
-      "label": "최저비용 마케팅 (0원~)",
-      "subtitle": "외부 브로커 수수료(3.14억) 의존을 끊는 (주)새창 무료·소액 로컬 직유입 채널",
+      "label": "저가 가성비 마케팅",
+      "subtitle": "외부 브로커 수수료(3.14억) 의존을 줄이는 (주)새창 저가·고효율 로컬 직유입 채널",
       "unitLabel": "원",
       "sampleCount": 7,
       "rangeMin": 0,
       "rangeMax": 2500000,
-      "note": "무료 등록·오가닉 채널 5종(0원)으로 검색·채팅 직유입 퍼널을 먼저 깔고, 70만~250만 원대 파주·서북권 현장 파일럿으로 B2B/B2C 고정 물량을 검증합니다.",
+      "note": "자체 운영·오가닉 채널 5종으로 검색·채팅 직유입 퍼널을 먼저 깔고, 70만~250만 원대 파주·서북권 현장 파일럿으로 B2B/B2C 고정 물량을 검증합니다.",
       "items": [
         {
           "name": "① 네이버 스마트플레이스 · 롱테일 블로그 SEO",
           "amount": 0,
-          "displayValue": "0원 (자체 운영)",
+          "displayValue": "저가 (자체 운영)",
           "barPercent": 28,
           "scaleType": "free_channel",
-          "scaleLabel": "0원 · 오가닉",
+          "scaleLabel": "저가 · 오가닉",
           "tag": "검색 신뢰",
           "detail": "‘파주 폐차장’, ‘운정 조기폐차’, ‘문산 법인폐차’, ‘압류차 폐차’ 등 세부 키워드와 KADRA 관허 번호·필요서류 도식 블로그 글을 플레이스와 연동해 검색 직유입 확보.",
           "sourceId": "kadra_scrap_yard"
@@ -682,10 +682,10 @@
         {
           "name": "② 당근마켓 비즈프로필 · 동네 채팅 견적",
           "amount": 0,
-          "displayValue": "0원 (유료광고 선택)",
+          "displayValue": "저가 (광고 선택)",
           "barPercent": 28,
           "scaleType": "free_channel",
-          "scaleLabel": "0원 · 로컬",
+          "scaleLabel": "저가 · 로컬",
           "tag": "반경 타겟",
           "detail": "파주 운정·교하·일산·김포 주민 대상 조기폐차 기간 안내·원스톱 무료 견인 소식 게시. 전화 부담을 낮춘 1:1 채팅 문의와 단골 확보(유료 광고는 60만 원 테스트 선택).",
           "sourceId": "arch_strategy_drive"
@@ -693,10 +693,10 @@
         {
           "name": "③ 카카오톡 채널 3분 사진견적 · 자동 알림톡",
           "amount": 0,
-          "displayValue": "0원 (채널 기본)",
+          "displayValue": "저가 (채널 기본)",
           "barPercent": 32,
           "scaleType": "free_channel",
-          "scaleLabel": "0원 · 전환",
+          "scaleLabel": "저가 · 전환",
           "tag": "이탈 방지",
           "detail": "차량 사진 3장+촉매 유무 4문항 사전 체크 챗봇으로 허위 감가 분쟁을 차단하고, 상차→계근표→말소증명서 4단계 안내로 지인 추천(바이럴) 루프 구축.",
           "sourceId": "arch_strategy_drive"
@@ -704,10 +704,10 @@
         {
           "name": "④ 구글 비즈니스 프로필 (GBP) · 리뷰 루프",
           "amount": 0,
-          "displayValue": "0원 (무료 등록)",
+          "displayValue": "저가 (기본 등록)",
           "barPercent": 24,
           "scaleType": "free_channel",
-          "scaleLabel": "0원 · 지도",
+          "scaleLabel": "저가 · 지도",
           "tag": "지도 상단",
           "detail": "24시간 상담·무료 견인·당일 말소·관허 직거래 표기 후, 말소 완료 차주에게 문자/카톡 리뷰 요청으로 지도 검색 신뢰도 강화.",
           "sourceId": "kadra_scrap_yard"
@@ -715,10 +715,10 @@
         {
           "name": "⑤ 유튜브 쇼츠 · 투명 계근 15~30초 숏폼",
           "amount": 0,
-          "displayValue": "0원 (스마트폰 촬영)",
+          "displayValue": "저가 (스마트폰 촬영)",
           "barPercent": 34,
           "scaleType": "free_channel",
-          "scaleLabel": "0원 · 확산",
+          "scaleLabel": "저가 · 확산",
           "tag": "알고리즘",
           "detail": "‘견인비 요구하는 불법 업체 거르는 법’, ‘조기폐차 실수 3가지’, 실제 계근·해체 타임랩스 영상을 올리고 고정 댓글로 카톡 직거래 링크 연결.",
           "sourceId": "arch_strategy_drive"
@@ -753,7 +753,7 @@
       "phase": "STEP 1 · 2026.12–2027.01",
       "window": "D-132 ~ D-100",
       "title": "미래환경기업 육성(도약) 접수 & 무료 직유입 오픈",
-      "detail": "2026.12.30~2027.02.01 KEITI 접수, 창업도약패키지·기보 청년우대보증 준비, 네이버·당근·카톡·구글 0원 퍼널 가동"
+      "detail": "2026.12.30~2027.02.01 KEITI 접수, 창업도약패키지·기보 청년우대보증 준비, 네이버·당근·카톡·구글 저가 가성비 퍼널 가동"
     },
     {
       "phase": "STEP 2 · 2027.01–02",

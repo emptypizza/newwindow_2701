@@ -522,7 +522,7 @@ function initExplorerSection(data) {
         grant_est: '출연 · 인증 · 협력 R&D',
         public_pool: '전체 공고 예산',
         loan_cap: '기업·건당 보증/융자 한도',
-        free_channel: '0원 · 무료 채널',
+        free_channel: '저가 · 자체 운영',
         pilot_budget: '소액 · 현장 파일럿',
       };
       const seen = new Set();
